@@ -1,9 +1,7 @@
 <h1 align="center">Hi 👋, I'm R G Rahimol</h1>
 <h3 align="center">React.js & MERN Stack Developer from India</h3>
 
-<p align="left"> 
-  <img src="https://komarev.com/ghpvc/?username=Rahimol97&label=Profile%20Views&color=blue&style=for-the-badge" alt="profile views" /> 
-</p>
+
 ## 🚀 About Me
 
 - 💻 5+ years of experience in Software Development
